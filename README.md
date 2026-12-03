@@ -1,6 +1,7 @@
 # NoteKeeper
 
-A modern note management application built with **.NET 10** and **PostgreSQL**, following **Clean Architecture** principles.
+A modern note management application built with **.NET 10** and **PostgreSQL**, following **Clean Architecture**
+principles.
 
 ---
 
@@ -18,18 +19,20 @@ A modern note management application built with **.NET 10** and **PostgreSQL**, 
 
 - **JWT Token Algorithm:** EdDSA (Ed25519)
 - **Authentication Providers:**
-  - Native (email/password)
-  - Google OpenID Connect (OIDC)
+    - Native (email/password)
+    - Google OpenID Connect (OIDC)
 - **Refresh Token Workflow:**
-  - Access tokens have a short expiration time for security.
-  - Refresh tokens are issued alongside access tokens and can be exchanged for new tokens without requiring re-authentication.
-  - Refresh token expiration, storage, and revocation mechanisms are handled within the application’s secure infrastructure layer using Redis.
+    - Access tokens have a short expiration time for security.
+    - Refresh tokens are issued alongside access tokens and can be exchanged for new tokens without requiring
+      re-authentication.
+    - Refresh token expiration, storage, and revocation mechanisms are handled within the application’s secure
+      infrastructure layer using Redis.
 
 ---
 
 ## 📐 Tech Stack
 
-- **Backend:** ASP.NET Core (.NET 9)
+- **Backend:** ASP.NET Core (.NET 11)
 - **Database:** PostgreSQL
 - **Authentication:** JWT (EdDSA) + Google OpenID Connect
 - **Architecture Style:** Clean Architecture
